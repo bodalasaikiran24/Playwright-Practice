@@ -10,4 +10,13 @@ test('login' , async({page}) =>{
 
     await page.getByRole('button', {name : 'Login'}).click();
 
+    await expect(page.getByText('Products')).toBeVisible();
+     await page.locator('.inventory_item')
+            .filter({ hasText: 'Sauce Labs Backpack' })
+            .getByRole('button', { name: 'Add to cart' })
+            .click();
+
+  // 6. Cart icon మీద '1' వచ్చిందో లేదో చెక్ చేయండి
+  await expect(page.locator('.shopping_cart_badge')).toHaveText('1');
+
 } )
