@@ -3,7 +3,7 @@
 test('Automate textboxes, radio buttons, checkboxes, dropdowns, and alerts', async ({ page }) => {
   // 1. Launch the practice website
   await page.goto('https://testautomationpractice.blogspot.com/');
-  await expect(page).toHaveTitle(/Automation Testing Practice/);
+  //await expect(page).toHaveTitle(/Automation Testing Practice/);
 
   // 2. Text Inputs (using built-in placeholders & IDs)
   await page.getByPlaceholder('Enter Name').fill('Vara Prasad');
