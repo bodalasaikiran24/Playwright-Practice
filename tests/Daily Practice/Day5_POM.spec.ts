@@ -20,7 +20,7 @@ export class LoginPage {
   }
 }
 
-// --- ఇక్కడ నుండి కింద ఉన్న లైన్లు యాడ్ చేసి Ctrl + S నొక్కండి ---
+// ---  Ctrl + S  ---
 test('Day 5 - POM Login Test', async ({ page }) => {
   await page.goto('https://saucedemo.com', { waitUntil: 'domcontentloaded' });
 

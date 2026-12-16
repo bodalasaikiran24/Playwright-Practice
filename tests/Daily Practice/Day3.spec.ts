@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 test('Day 3 - Live Website Alerts & Frames Practice', async ({ page }) => {
-  // URL కట్ అవ్వకుండా రెండు ముక్కలుగా కలిపి ఇస్తున్నాం
+  // URL 
   const practiceUrl = 'https://rahulshettyacademy.com' + '/AutomationPractice/';
   await page.goto(practiceUrl, { waitUntil: 'domcontentloaded' });
 
