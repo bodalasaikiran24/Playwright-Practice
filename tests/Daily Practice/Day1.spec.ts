@@ -17,4 +17,5 @@ await page.goto(practiceUrl,{waitUntil: 'domcontentloaded'});
   // 4. getByPlaceholder: 'Type to Select Countries' 
   await page.getByPlaceholder('Enter Your Name').fill('India');
   
+  
 });
