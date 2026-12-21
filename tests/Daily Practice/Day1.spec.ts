@@ -7,7 +7,6 @@ await page.goto(practiceUrl,{waitUntil: 'domcontentloaded'});
 
 
 
- 
 
   // 2. getByText: 
   await expect(page.getByText('Practice Page')).toBeVisible();
