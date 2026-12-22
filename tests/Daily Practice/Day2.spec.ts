@@ -22,4 +22,5 @@ test('Day 2 - Live Website Radio, Checkboxes & Dropdown', async ({ page }) => {
   const dropdown = page.locator('#dropdown-class-example');
   await dropdown.selectOption('option2');
   await expect(dropdown).toHaveValue('option2');
+
 });
